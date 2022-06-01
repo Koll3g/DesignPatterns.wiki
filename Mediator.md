@@ -1,5 +1,5 @@
-- Problem 
-- Lösung 
-- UML Diagram 
-- Vorteile, Nachteile 
-- TestCode, Prod-Code
+Problem 
+Lösung 
+UML Diagram 
+Vorteile, Nachteile 
+TestCode, Prod-Code
