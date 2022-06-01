@@ -1,3 +1,16 @@
-Welcome to the DesignPatterns wiki!
-
-[[Mediator]]
+## Individual Design Pattern Pages
+- [[Prototype]]
+- [[Builder]]
+- [[Bridge]]
+- [[Flyweight]]
+- [[Facade]]
+- [[Proxy]]
+- [[Chain of Responsibility]]
+- [[Command]]
+- [[Iterator]]
+- [[Mediator]]
+- [[Memento]]
+- [[Observer]]
+- [[State]]
+- [[Visitor]]
+- [[Template Method]]
