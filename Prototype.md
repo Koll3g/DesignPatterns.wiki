@@ -29,42 +29,7 @@ initialisiert beim erzeugen des neuen Objektes alle Felder mit den Werten des zu
 Ein Objekt, das Klonen unterstützt, wird meistens als Prototyp bezeichnet.
 
 # UML Diagram
-
-```mermaid
-classDiagram
-    
-    IShapePrototype <|.. Shape
-    Shape <|-- Circle
-    Shape <|-- Rectangle
-    class IShapePrototype{
-        <<interface>>
-        Clone()
-    }
-    class Shape{
-        <<abstract>>
-        +Int x
-        +Int y
-        +Shape()
-        +Shape(Shape source)
-        +Clone()*
-        +Equals(Object obj)
-    }
-    class Circle{
-        +Int radius
-        +Circle()
-        +Circle(Circle source)
-        +Clone()
-        +Equals(Object obj)
-    }
-    class Rectangle{
-        +Int width
-        +Int height
-        +Rectangle()
-        +Rectangle(Rectangle source)
-        +Clone()
-        +Equals(Object obj)
-    }
-```
+![image](https://user-images.githubusercontent.com/75679578/172367869-b5673f2d-e811-452a-a64a-bb820085d30b.png)
 
 # Vorteile, Nachteile 
 
