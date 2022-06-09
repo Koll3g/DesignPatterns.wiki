@@ -1,5 +1,3 @@
-# State
-
 ## Problem
 
 Die Hauptidee ist, dass es zu jedem Zeitpunkt eine endliche Anzahl von Zuständen gibt, in denen sich ein Programm befinden kann. Innerhalb jedes einzigartigen Zustands verhält sich das Programm anders, und das Programm kann sofort von einem Zustand in einen anderen umgeschaltet werden.
