@@ -31,7 +31,7 @@ Objekt zu extrahieren, das als Iterator bezeichnet wird.
 
 # UML Diagram
 
-![markdown logo]("D:\reposD\Design_Pattern_Schule\Iterator\iterator.png" "UML")
+![markdown logo]("[D:\reposD\Design_Pattern_Schule\Iterator\iterator.png](https://github.com/Koll3g/DesignPatterns/blob/main/Iterator/iterator.png)" "UML")
 <!-- 
 ```mermaid
 classDiagram
