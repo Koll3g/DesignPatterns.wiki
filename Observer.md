@@ -33,7 +33,8 @@ If your app has several different types of publishers and you want to make your 
 
 ![Notifying objects about events that happen to other objects.](https://refactoring.guru/images/patterns/diagrams/observer/example.png?id=6d0603ab5a00e4463b81d9639cd746a2)
 
-`// The base publisher class includes subscription management
+`
+// The base publisher class includes subscription management
 // code and notification methods.
 class EventManager is
     private field listeners: hash map of event types and listeners
@@ -119,7 +120,8 @@ class Application is
         emailAlerts = new EmailAlertsListener(
             "admin@example.com",
             "Someone has changed the file: %s")
-        editor.events.subscribe("save", emailAlerts)`
+        editor.events.subscribe("save", emailAlerts)
+`
 
 
 
